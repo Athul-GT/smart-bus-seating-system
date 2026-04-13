@@ -1,0 +1,6 @@
+package com.example.equibus_booking_system
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity() {
+}

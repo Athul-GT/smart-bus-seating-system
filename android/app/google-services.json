@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "70835412042",
+    "firebase_url": "https://equibus-cbe74-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "equibus-cbe74",
+    "storage_bucket": "equibus-cbe74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70835412042:android:72a0173be6585b076a1ab3",
+        "android_client_info": {
+          "package_name": "com.example.equibus_booking_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7KYzu8hZx0rmcfdSRLrKmbgKG3BZ_sl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
